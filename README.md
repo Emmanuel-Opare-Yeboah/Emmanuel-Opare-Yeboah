@@ -1,6 +1,6 @@
 # Hi there, I'm Emmanuel Opare Yeboah 👋
 
-### Electronics Engineer | Software Developer | Robotics & IoT Enthusiast | Entrepreneur
+### Electronics Engineer | Telecommunications and Networking Engineer | Software Developer | Robotics & IoT Enthusiast | Entrepreneur
 
 Welcome to my GitHub profile!
 
