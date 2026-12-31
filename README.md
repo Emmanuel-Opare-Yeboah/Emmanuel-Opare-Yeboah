@@ -59,7 +59,25 @@ Stay tuned as I document my development journey and share my work here.
 
 ### 🤝 Let's Connect
 
-I'm always interested in connecting with developers, engineers, innovators and entrepreneurs to learn, collaborate and build meaningful solutions.  👋
+I'm always interested in connecting with developers, engineers, innovators and entrepreneurs to learn, collaborate and build meaningful solutions.
+
+**Professional Network**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/emmanuel-opare-yeboah-ab17aa330/)
+
+**Social Media & Community**
+
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/opizarotech/)
+
+[![X](https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/opizarotech)
+
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@OpizaroTech)
+
+**Development & Contact**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Emmanuel-Opare-Yeboah)
+
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kwabenayeboah.opizarotech@gmail.com)
 
 <!--
 **Emmanuel-Opare-Yeboah/Emmanuel-Opare-Yeboah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
